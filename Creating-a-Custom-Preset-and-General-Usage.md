@@ -13,7 +13,7 @@ Clicking on the "Add" button will add an empty Slider with its value set to 0
 
 Notice the Instance ID is set to 0x0... This is where S3PE comes into play. Inside of your Base Game Installation Folder/GameData/Shared/Packages folder, the FullBuild0.package and DeltaBuild0.package contain resources with the FACE Tag, by opening these packages with S3PE you can filter by this Tag. These are the slider resources you can use in your custom preset. You can also use custom sliders by opening their packages and locating their FACE resources.
 
-![](https://cdn.discordapp.com/attachments/699381841160962103/911810963597049886/unknown.png)
+![](https://cdn.discordapp.com/attachments/699381841160962103/911288418997256262/unknown.png)
 
 Right click the one you want, click on "Details" then copy the Instance field and paste it into the Instance field of the Face Preset Editor, with your newly added slider selected.
 
@@ -47,5 +47,5 @@ If you wish to modify an existing EA preset, these can be found in your Base Gam
 
 To find the FACE resources, you can also look for the FBLN resources, this might be easier. S3PE will display the TGI of the FACE resource associated with the slider on the preview on the right. If the slider is bi-directional, it will likely have two resources, if so the top one is the FACE resource for the right side (1 to 256) and the bottom one is the resource for the left side (-1 to -256)
 
-![](https://cdn.discordapp.com/attachments/699381841160962103/911288418997256262/unknown.png)
+![](https://cdn.discordapp.com/attachments/699381841160962103/911810963597049886/unknown.png)
 
