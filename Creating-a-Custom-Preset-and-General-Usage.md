@@ -31,7 +31,8 @@ You can now use the controls below "Slider Amount:" to tweak the slider value.
 
 With the Multiply field you can change the limit of the slider, so you can go out of bounds and make crazy presets. With the "Set NRaas Numeric Value" you can utilize the slider values that the MasterController displays in CAS, which range from -256 to 256.
 
-Most sliders aren't meant to go below 0, most Bi-Directional sliders have two FACE files that take positive values. For example, Nose Scale is composed of NoseScaleUp and NoseScaleDown, so if you want to set Nose Scale to -0.5 you'd want to add the NoseScaleDown resource set to 0.5. There are exceptions to this however, such as the NoseNostrilScale slider, which only has one FACE Resource that can take negative values.
+Most sliders aren't meant to go below 0, most Bi-Directional sliders have two FACE files that take positive values. For example, Nose Scale is composed of NoseScaleUp and NoseScaleDown, so if you want to set Nose Scale to -0.5 you'd want to add the NoseScaleDown resource set to 0.5. 
+There are exceptions to this however, such as the NoseNostrilScale slider, which despite being bi-directional only has one FACE resource. In this case, it can take a negative value for the left side.
 
 When you're done adding and tweaking your sliders, you can go to File -> Save and choose an appropriate name and location for the project file. This is not the file format the game utilizes, but it has the ability to store the names you gave to the sliders which is useful. After this, you can go to File -> Export, which will generate a file the game can read, but if you import this file into the software slider names will be gone.
 
