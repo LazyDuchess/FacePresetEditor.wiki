@@ -48,6 +48,8 @@ That should be it! Save the package, put it into your Mods folder and the new pr
 
 If you wish to modify an existing EA preset, these can be found in your Base Game Installation Folder/GameData/Shared/Packages/FullBuild0.package. Open this package with S3PE and filter by the "CBLN" tag. You can extract these files and with the Face Preset Editor, go to File -> Import and locate them to modify them.
 
+# (Probably) Easier way to find sliders
+
 To find the FACE resources, you can also look for the FBLN resources, this might be easier. S3PE will display the TGI of the FACE resource associated with the slider on the preview on the right. If the slider is bi-directional, it will likely have two resources, if so the top one is the FACE resource for the right side (1 to 256) and the bottom one is the resource for the left side (-1 to -256)
 
 ![](https://cdn.discordapp.com/attachments/699381841160962103/911810963597049886/unknown.png)
