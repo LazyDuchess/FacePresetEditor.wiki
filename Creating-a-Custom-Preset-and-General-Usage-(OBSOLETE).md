@@ -1,3 +1,5 @@
+### This is the old-fashioned manual way of creating presets.
+
 To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.htm) and the Face Preset Editor, of course.
 
 First, open the Face Preset Editor. This will create a new empty project, it should look like this:
