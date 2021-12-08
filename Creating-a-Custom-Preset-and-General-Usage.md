@@ -1,5 +1,3 @@
-### Warning: Head & Ears presets currently don't show up in-game for some reason. This will be looked into eventually.
-
 To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.htm) and the Face Preset Editor, of course.
 
 First, open the Face Preset Editor. This will create a new empty project, it should look like this:
