@@ -34,9 +34,9 @@ From this window, you can select multiple presets at once, this is why I recomme
 
 ![](https://cdn.discordapp.com/attachments/699381841160962103/918272509797875712/unknown.png)
 
-I recommend choosing yes, so you can simply create a new package in S3PE -> Import -> From file... and choose all the new presets at once.
+I recommend choosing yes, so you can simply create a new package in S3PE -> Import -> From file... and choose all the new .compblend files at once.
 
-9. You will now have new files in the same location as your exported XML files:
+9. You will now have new .compblend files in the same location as your exported XML files:
 
 ![](https://cdn.discordapp.com/attachments/699381841160962103/918272857887371334/unknown.png)
 
@@ -44,7 +44,7 @@ These are ready to go into the game.
 
 10. Open S3PE and go to -> File -> New.
 
-11. Now you can right click on the white Resources area -> Import -> From file... And select all of your converted presets at once:
+11. Now you can right click on the white Resources area -> Import -> From file... And select all of your .compblend presets at once:
 
 ![](https://cdn.discordapp.com/attachments/699381841160962103/918273327108325396/unknown.png)
 
@@ -58,4 +58,4 @@ These are ready to go into the game.
 
 This will force the preset to generate as a Head and Ears preset, and will include every single slider that affects the Sim, not just the ones pertinent to the head region.
 
-2. You can go to File -> Open and load a game exported XML face preset file into FacePresetEditor, then modify it and File -> Export it into an usable compblend. Do this if you wish to make manual adjustments to an exported preset, add sliders, etc.
+2. You can go to File -> Open and load a game exported XML face preset file into FacePresetEditor, then modify it and File -> Export it into an usable .compblend. Do this if you wish to make manual adjustments to an exported preset, add sliders, etc.
