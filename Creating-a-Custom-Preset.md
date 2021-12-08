@@ -1,6 +1,6 @@
 # Pre-Requisites
 
-To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.htm), the Face Preset Editor and the mod for the game (The "ld_PresetMaker_Mod.zip" file in Releases)
+To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.htm), the Face Preset Editor and the mod for the game (The "ld_PresetMaker_Mod.zip" file in [Releases](https://github.com/LazyDuchess/FacePresetEditor/releases))
 
 # Tutorial
 
