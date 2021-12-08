@@ -4,7 +4,7 @@ To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.ht
 
 # Tutorial
 
-1. Install the PresetMaker mod by extracting the zip into your **Documents/Electronic Arts/The Sims 3/Mods/Packages** folder.
+1. Install the PresetMaker mod by extracting the ld_PresetMaker_Mod.zip into your **Documents/Electronic Arts/The Sims 3/Mods/Packages** folder.
 
 2. Launch TS3, go into Create-A-Sim and edit a Sim's face to your liking, we'll be making presets from their face.
 
