@@ -1,4 +1,8 @@
+# Pre-Requisites
+
 To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.htm), the Face Preset Editor and the mod for the game (The "ld_PresetMaker_Mod.zip" file in Releases)
+
+# Tutorial
 
 1. Install the PresetMaker mod by extracting the zip into your **Documents/Electronic Arts/The Sims 3/Mods/Packages** folder.
 
@@ -43,3 +47,13 @@ These are ready to go into the game.
 ![](https://cdn.discordapp.com/attachments/699381841160962103/918273327108325396/unknown.png)
 
 12. Save the package into your Mods folder and quit S3PE. If you did everything right, your new presets should show up in-game!
+
+# Extra
+
+1. Optionally, you can add a 1 after the name of your preset in the presetexport cheat. Like so:
+
+![](https://cdn.discordapp.com/attachments/699381841160962103/918276224911015976/unknown.png)
+
+This will force the preset to generate as a Head and Ears preset, and will include every single slider that affects the Sim, not just the ones pertinent to the head region.
+
+2. You can go to File -> Open and load a game exported XML face preset file into FacePresetEditor, then modify it and File -> Export it into an usable compblend. Do this if you wish to make manual adjustments to an exported preset, add sliders, etc.
