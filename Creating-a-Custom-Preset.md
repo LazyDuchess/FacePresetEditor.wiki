@@ -24,6 +24,8 @@ To create a custom preset you will need [S3PE](http://www.simlogical.com/s3pe.ht
 
 7. Open the FacePresetEditor, head to Tools -> Batch Convert XMLs and locate the presets you exported from inside the game. They should be in your Documents/Electronic Arts/The Sims 3 folder.
 
+![](https://cdn.discordapp.com/attachments/699381841160962103/918277824102674502/unknown.png)
+
 ![](https://cdn.discordapp.com/attachments/699381841160962103/918272326808789083/unknown.png)
 
 From this window, you can select multiple presets at once, this is why I recommended you make all the presets you want while you're ingame.
